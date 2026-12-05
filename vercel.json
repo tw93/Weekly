@@ -177,6 +177,11 @@
   ],
   "redirects": [
     {
+      "source": "/contact",
+      "destination": "/about",
+      "permanent": false
+    },
+    {
       "source": "/posts/:id(\\d+)-:title*",
       "destination": "/posts/:id",
       "permanent": true
