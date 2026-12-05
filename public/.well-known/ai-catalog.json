@@ -1,0 +1,39 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "潮流周刊 (Tw93 Weekly)",
+    "identifier": "did:web:weekly.tw93.fun"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:weekly.tw93.fun:llms",
+      "displayName": "Tw93 Weekly Index (llms.txt)",
+      "type": "text/plain",
+      "url": "https://weekly.tw93.fun/llms.txt"
+    },
+    {
+      "identifier": "urn:air:weekly.tw93.fun:overview-md",
+      "displayName": "Tw93 Weekly Markdown Overview",
+      "type": "text/markdown",
+      "url": "https://weekly.tw93.fun/index.md"
+    },
+    {
+      "identifier": "urn:air:weekly.tw93.fun:openapi",
+      "displayName": "Tw93 Weekly Static API (OpenAPI 3.1)",
+      "type": "application/openapi+json",
+      "url": "https://weekly.tw93.fun/openapi.json"
+    },
+    {
+      "identifier": "urn:air:weekly.tw93.fun:agent-skills",
+      "displayName": "Tw93 Weekly Agent Skills Index",
+      "type": "application/json",
+      "url": "https://weekly.tw93.fun/.well-known/agent-skills/index.json"
+    },
+    {
+      "identifier": "urn:air:weekly.tw93.fun:sitemap",
+      "displayName": "Tw93 Weekly Sitemap Index",
+      "type": "application/xml",
+      "url": "https://weekly.tw93.fun/sitemap-index.xml"
+    }
+  ]
+}

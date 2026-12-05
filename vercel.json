@@ -52,6 +52,10 @@
           "value": "text/markdown; charset=utf-8"
         },
         {
+          "key": "Vary",
+          "value": "Accept, Accept-Encoding"
+        },
+        {
           "key": "X-Robots-Tag",
           "value": "noindex"
         },
@@ -148,8 +152,12 @@
       "source": "/",
       "headers": [
         {
+          "key": "Vary",
+          "value": "Accept, Accept-Encoding"
+        },
+        {
           "key": "Link",
-          "value": "</sitemap-index.xml>; rel=\"sitemap\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </llms.md>; rel=\"service-doc\"; type=\"text/markdown\", </openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\", </.well-known/api-catalog>; rel=\"api-catalog\", </en>; rel=\"alternate\"; hreflang=\"en\""
+          "value": "</sitemap-index.xml>; rel=\"sitemap\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </llms.md>; rel=\"service-doc\"; type=\"text/markdown\", </.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/json\", </openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\", </.well-known/api-catalog>; rel=\"api-catalog\", </en>; rel=\"alternate\"; hreflang=\"en\""
         }
       ]
     },
@@ -157,8 +165,12 @@
       "source": "/en",
       "headers": [
         {
+          "key": "Vary",
+          "value": "Accept, Accept-Encoding"
+        },
+        {
           "key": "Link",
-          "value": "</sitemap-index.xml>; rel=\"sitemap\", </en/index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </llms.md>; rel=\"service-doc\"; type=\"text/markdown\", </openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\", </.well-known/api-catalog>; rel=\"api-catalog\", </>; rel=\"alternate\"; hreflang=\"zh-Hans\""
+          "value": "</sitemap-index.xml>; rel=\"sitemap\", </en/index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </llms.md>; rel=\"service-doc\"; type=\"text/markdown\", </.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/json\", </openapi.json>; rel=\"service-desc\"; type=\"application/openapi+json\", </.well-known/api-catalog>; rel=\"api-catalog\", </>; rel=\"alternate\"; hreflang=\"zh-Hans\""
         }
       ]
     }
@@ -168,6 +180,30 @@
       "source": "/posts/:id(\\d+)-:title*",
       "destination": "/posts/:id",
       "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/index.md",
+      "permanent": false
+    },
+    {
+      "source": "/en",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/en/index.md",
+      "permanent": false
     },
     {
       "source": "/",
@@ -195,6 +231,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-index.xml"
+    },
     {
       "source": "/api",
       "destination": "/api/index.json"
