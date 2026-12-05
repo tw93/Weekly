@@ -11,6 +11,18 @@ import HeadPreload from '../../components/HeadPreload.astro';
 const posts = Object.values(import.meta.glob('./posts/*.md', { eager: true })) as any[];
 const allPosts = sortPosts(posts);
 const t = useTranslations('en');
+const latestListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: t('site.title'),
+  numberOfItems: Math.min(12, allPosts.length),
+  itemListElement: allPosts.slice(0, 12).map((post, idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name: post.frontmatter?.title || post.url,
+    url: new URL(post.url, SITE.homePage).href,
+  })),
+};
 ---
 
 <BaseLayout
@@ -20,9 +32,11 @@ const t = useTranslations('en');
   markdownUrl='/en/index.md'
 >
   <HeadPreload slot='head' allPosts={allPosts} />
+  <script slot='head' type='application/ld+json' set:html={JSON.stringify(latestListSchema)} />
 
   <Header layout='feed' />
-  <div class='feed-container mx-auto -mt-5 mb-12'>
+  <main class='feed-container mx-auto -mt-5 mb-12'>
+    <h1 class='sr-only'>{t('site.title')}</h1>
     <Feed allPosts={allPosts} />
-  </div>
+  </main>
 </BaseLayout>

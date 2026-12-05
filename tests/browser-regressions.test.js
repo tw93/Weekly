@@ -57,11 +57,14 @@ test('header rows share one centre line with no compensating margins', () => {
     assert.notEqual(start, -1, `${selector} is missing`);
     return source.slice(start, source.indexOf('}', start));
   };
-  for (const file of ['src/components/Header/Header.astro', 'src/components/LeftSidebar.astro']) {
+  for (const [file, headingSel] of [
+    ['src/components/Header/Header.astro', '.logo .logo-title'],
+    ['src/components/LeftSidebar.astro', '.logo h1'],
+  ]) {
     const source = read(file);
     assert.doesNotMatch(rule(source, '.logo .logo-image'), /margin-top/, `${file} pulls the cup off the line`);
-    assert.match(rule(source, '.logo h1'), /margin: 1px 0 0 -2px/, `${file} moves the Han title off the cup's centre`);
-    assert.match(rule(source, '.logo h1:lang(en)'), /margin-top: -1px/, `${file} leaves Latin capitals low`);
+    assert.match(rule(source, headingSel), /margin: 1px 0 0 -2px/, `${file} moves the Han title off the cup's centre`);
+    assert.match(rule(source, `${headingSel}:lang(en)`), /margin-top: -1px/, `${file} leaves Latin capitals low`);
   }
   assert.doesNotMatch(read('src/components/Header/HeaderRight.astro'), /\.header-right \{/);
   assert.doesNotMatch(rule(read('src/layouts/post.astro'), '.content-title .content-logo'), /margin-top/);

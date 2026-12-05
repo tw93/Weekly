@@ -1,0 +1,62 @@
+---
+import '../styles/markdown.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header/Header.astro';
+import { SITE } from '@/config';
+
+const heading = 'Privacy Policy · 隐私政策';
+const description =
+  'Privacy policy for 潮流周刊 (Tw93 Weekly, weekly.tw93.fun): static site architecture, no user accounts, GitHub Giscus comments, and contact details.';
+const pageURL = `${SITE.homePage}/privacy`;
+---
+
+<BaseLayout title={heading} description={description} pageURL={pageURL} content={{ title: heading }}>
+  <Header />
+  <main class='page-container mx-auto mb-16 -mt-2'>
+    <article class='markdown-body heti'>
+      <h1>{heading}</h1>
+
+      <p>
+        潮流周刊 (Tw93 Weekly, <a href={SITE.homePage}>weekly.tw93.fun</a>) is a statically generated publication written and maintained by Tw93. Reading the archive, RSS feed, Markdown endpoints, and JSON API requires no account, no login, and no personal information.
+      </p>
+
+      <h2>What this site does not collect</h2>
+      <ul>
+        <li>No user accounts, sign-ups, or passwords on weekly.tw93.fun.</li>
+        <li>No advertising networks, third-party ad trackers, or sale of reader data.</li>
+        <li>No personal data is required to fetch static HTML, Markdown, RSS, or JSON archive files.</li>
+      </ul>
+
+      <h2>Third-party services used on this site</h2>
+      <ul>
+        <li>
+          <strong>Hosting (Vercel)</strong>: Static pages and API files are served through Vercel's CDN, which may retain standard HTTP access logs (such as IP address, user agent, and requested path) for security and reliability.
+        </li>
+        <li>
+          <strong>Comments (GitHub Discussions via Giscus)</strong>: Issue pages embed Giscus comments backed by the public <a href={`https://github.com/${SITE.repo}`}>tw93/Weekly</a> repository. Signing in to leave a comment authenticates directly with GitHub under GitHub's privacy policy.
+        </li>
+        <li>
+          <strong>Email newsletter (optional)</strong>: If you voluntarily subscribe to email delivery through the linked newsletter form, your email address is handled by that mailing provider solely to deliver new issues, and you can unsubscribe at any time.
+        </li>
+      </ul>
+
+      <h2>中文说明</h2>
+      <p>
+        潮流周刊是一个静态生成的公开刊物网站，浏览文章、订阅 RSS、调用只读 JSON 和 Markdown 接口都不需要注册账号，也不会收集个人身份信息。站点托管在 Vercel，评论由 GitHub Discussions (Giscus) 承载，邮件订阅为自愿选择并随时可退订。
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, corrections, or content removal requests, email <a href='mailto:tw93@qq.com'>tw93@qq.com</a> or open an issue at <a href={`https://github.com/${SITE.repo}/issues`}>github.com/{SITE.repo}/issues</a>.
+      </p>
+    </article>
+  </main>
+</BaseLayout>
+
+<style>
+  article :global(h1) {
+    margin-block-start: 0;
+    margin-bottom: 24px;
+    line-height: 1.2;
+  }
+</style>

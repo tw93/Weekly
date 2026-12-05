@@ -24,7 +24,7 @@ const navClass = `nav-wrapper mx-auto ${layout === 'feed' ? 'feed-container' : '
         <AstroLogo size={40} class='pswp-ignore' />
       </a>
       <a href={translatePath('/')}>
-        <h1 class='text-gray-800 dark:text-gray-200'>{t('site.title')}</h1>
+        <span class='logo-title text-gray-800 dark:text-gray-200'>{t('site.title')}</span>
       </a>
     </div>
     <HeaderRight />
@@ -75,13 +75,14 @@ const navClass = `nav-wrapper mx-auto ${layout === 'feed' ? 'feed-container' : '
   }
 
   /* Title ink at about 0.7 of the cup's, 12px off it, on the cup's centre. */
-  .logo h1 {
+  .logo .logo-title {
+    display: block;
     font: inherit;
     margin: 1px 0 0 -2px;
   }
 
   /* Latin capitals sit 1.3px lower in the line box than Han glyphs do. */
-  .logo h1:lang(en) {
+  .logo .logo-title:lang(en) {
     margin-top: -1px;
   }
 

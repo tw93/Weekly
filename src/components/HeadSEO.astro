@@ -42,7 +42,7 @@ const sameAs = [`https://github.com/${githubId}`, `https://github.com/${repo}`, 
 // cssSelector and xpath must not be combined in one SpeakableSpecification
 const speakable = {
   '@type': 'SpeakableSpecification',
-  cssSelector: isArticle ? ['.content-title', '.markdown-body blockquote'] : ['header h1', '.card-content p'],
+  cssSelector: isArticle ? ['.content-title', '.markdown-body blockquote'] : ['main h1', '.card-content p'],
 };
 
 const person = {
