@@ -1,0 +1,4 @@
+/contact /about 302
+/sitemap.xml /sitemap-index.xml 200
+/api /api/index.json 200
+/.well-known/agent-skills /.well-known/agent-skills/index.json 200

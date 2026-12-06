@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "include": [
+    "/",
+    "/en",
+    "/posts/*",
+    "/api/subscribe",
+    "/api/confirm"
+  ],
+  "exclude": [
+    "/_astro/*",
+    "/assets/*",
+    "/fonts/*",
+    "/styles/*",
+    "/pagefind/*"
+  ]
+}

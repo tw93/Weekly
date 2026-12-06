@@ -1,0 +1,64 @@
+/styles/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/fonts/*
+  Cache-Control: public, max-age=604800
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Vary: Accept, Accept-Encoding
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+
+/*/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Vary: Accept, Accept-Encoding
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+
+/*/*/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Vary: Accept, Accept-Encoding
+  X-Robots-Tag: noindex
+  Access-Control-Allow-Origin: *
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/*/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/api/*
+  Access-Control-Allow-Origin: *
+
+/openapi.json
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/feeds/*.jsonl
+  Content-Type: application/x-ndjson; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/api-catalog
+  Content-Type: application/linkset+json;profile="https://www.rfc-editor.org/info/rfc9727"
+  Access-Control-Allow-Origin: *
+
+/.well-known/*
+  Access-Control-Allow-Origin: *
+
+/
+  Vary: Accept, Accept-Encoding
+  Link: </sitemap-index.xml>; rel="sitemap", </index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"; type="text/plain", </llms.md>; rel="service-doc"; type="text/markdown", </.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", </openapi.json>; rel="service-desc"; type="application/openapi+json", </.well-known/api-catalog>; rel="api-catalog", </en>; rel="alternate"; hreflang="en"
+
+/en
+  Vary: Accept, Accept-Encoding
+  Link: </sitemap-index.xml>; rel="sitemap", </en/index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"; type="text/plain", </llms.md>; rel="service-doc"; type="text/markdown", </.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", </openapi.json>; rel="service-desc"; type="application/openapi+json", </.well-known/api-catalog>; rel="api-catalog", </>; rel="alternate"; hreflang="zh-Hans"
