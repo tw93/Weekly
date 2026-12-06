@@ -4,7 +4,7 @@
 
 Weekly is an Astro and Markdown static site for weekly posts.
 
-Deploy surface: pushing `main` is production. Vercel builds and publishes `weekly.tw93.fun` automatically on every push; there is no staging.
+Deploy surface: pushing `main` is production. `.github/workflows/deploy-cloudflare.yml` builds and publishes `weekly.tw93.fun` to Cloudflare Pages (`weekly-tw93`) automatically on every push; there is no staging (migrated from Vercel 2026-12-06). The Vercel project `weekly` has `weekly.tw93.fun` removed and ignores builds unless `api/` changes; it stays alive solely as the `weekly-faberon.vercel.app` fallback host for `/api/subscribe` and `/api/confirm` while Resend secrets remain in Vercel env.
 
 ## Repository Map
 
@@ -22,10 +22,10 @@ Deploy surface: pushing `main` is production. Vercel builds and publishes `weekl
   - `src/pages/api/` - read-only JSON API; `src/pages/openapi.json.ts` describes it; `src/pages/feeds/posts.jsonl.ts` and `src/pages/schemamap.xml.ts` are the structured-data feeds.
   - `src/aboutMarkdown.ts` plus `src/data/about.*.md` and `src/data/faq.ts` - single source for `/about`, `/en/about` and their `.md` twins.
   - `public/.well-known/` - RFC 9727 API catalog and the Agent Skills index; `public/skills/` - published SKILL.md.
-  - `vercel.json` - content types for `.md`/`.jsonl`/`api-catalog`, RFC 8288 `Link` headers, `/api` rewrite, `?mode=agent` redirect. Every `.md` mirror also sends `X-Robots-Tag: noindex`: Google crawled them as pages competing with the issues they copy (`posts/290.md` sat in Search Console's crawled-not-indexed list, 2026-11-25), and agents still read them.
+  - `public/_headers`, `public/_redirects`, `public/_routes.json`, `functions/_middleware.js` (mirroring `vercel.json`) - production Cloudflare Pages content types for `.md`/`.jsonl`/`api-catalog`, RFC 8288 `Link` headers, `/api` rewrite, `?mode=agent` & `Accept: text/markdown` 302 negotiation. Every `.md` mirror also sends `X-Robots-Tag: noindex`: Google crawled them as pages competing with the issues they copy (`posts/290.md` sat in Search Console's crawled-not-indexed list, 2026-11-25), and agents still read them.
 - `.github/workflows/verify.yml` - read-only `pnpm test` on pull requests and manual dispatch; it never commits.
-- `.github/workflows/build.yml` - the main-only, daily and on-push content writer: translate missing posts, regenerate indexes and the public Skill from the built API, verify them, make one scoped commit, and ping IndexNow. It does not deploy the site; Vercel does.
-- `api/` - the only server code: Vercel Functions for the email newsletter (`api/subscribe.js`, `api/confirm.js`, shared `api/_newsletter.js`; an underscore file is not deployed as a function). `scripts/newsletter.js` turns a published issue or blog post into an email, and `.github/workflows/newsletter.yml` sends it, manual dispatch only. See «Newsletter».
+- `.github/workflows/build.yml` - the main-only, daily and on-push content writer: translate missing posts, regenerate indexes and the public Skill from the built API, verify them, make one scoped commit, and ping IndexNow. It does not deploy the site; `.github/workflows/deploy-cloudflare.yml` deploys to Cloudflare Pages (`weekly-tw93`).
+- `functions/api/` + `api/` - the only server code, for the email newsletter (`subscribe.js`, `confirm.js`). On Cloudflare Pages (`functions/api/`), requests transparently proxy to `https://weekly-faberon.vercel.app` when `RESEND_API_KEY` is absent in CF env (auto-switching to local CF execution if the 6 Resend env vars are ever added there); `api/` (`api/_newsletter.js`, underscore files are not routes) remains the Vercel Functions host. `scripts/newsletter.js` turns a published issue or blog post into an email, and `.github/workflows/newsletter.yml` sends it, manual dispatch only. See «Newsletter».
 
 ## Commands
 
@@ -91,8 +91,8 @@ Readers of the Weekly and of tw93.fun subscribe by email through Resend, sent fr
 
 - Double opt-in, stateless: `/api/subscribe` only mails an HMAC-signed confirmation link (valid two to three days), and only the POST behind the button on `/api/confirm` writes the contact; a GET never writes, because mail scanners open every link. The same request on the same day reuses one Resend idempotency key, so repeated submissions mail one confirmation.
 - `/api/subscribe` accepts only `Origin` `https://weekly.tw93.fun` and `https://tw93.fun` (the blog form posts here cross-origin), drops honeypot submissions, and answers 503 when any setting is missing rather than half-working.
-- Resend keys live only in Vercel and GitHub secrets: Vercel needs `RESEND_API_KEY`, `NEWSLETTER_SECRET` (32+ characters), `RESEND_SEGMENT_ZH`, `RESEND_SEGMENT_EN`, `RESEND_TOPIC_WEEKLY`, `RESEND_TOPIC_BLOG`; the workflow needs the same minus the secret, plus `NEWSLETTER_TEST_TO`. Segments split by language, topics by site, and both topics were created with default Opt-in. New contacts must explicitly opt out of unselected topics; existing contacts keep their other choices. Duplicate detection checks both the requested topics and the language segment.
-- The form renders only when the Vercel build sets `PUBLIC_NEWSLETTER=1`. Turn it on only after a real signup, confirm and test send went through, and in the same change replace the FAQ line that says there is no mailing list.
+- Resend keys currently live in Vercel (`weekly-faberon.vercel.app`, proxied by Cloudflare Pages `functions/api/`) and GitHub secrets: the API backend needs `RESEND_API_KEY`, `NEWSLETTER_SECRET` (32+ characters), `RESEND_SEGMENT_ZH`, `RESEND_SEGMENT_EN`, `RESEND_TOPIC_WEEKLY`, `RESEND_TOPIC_BLOG` (if ever copied into Cloudflare Pages `weekly-tw93` env, `functions/api/` runs locally and the Vercel `weekly` project can be deleted); the workflow needs the same minus the secret, plus `NEWSLETTER_TEST_TO`. Segments split by language, topics by site, and both topics were created with default Opt-in. New contacts must explicitly opt out of unselected topics; existing contacts keep their other choices. Duplicate detection checks both the requested topics and the language segment.
+- The form renders only when the build sets `PUBLIC_NEWSLETTER=1` (in `.github/workflows/deploy-cloudflare.yml` or local env). Turn it on only after a real signup, confirm and test send went through, and in the same change replace the FAQ line that says there is no mailing list.
 - Sending is never automatic: run the workflow with `mode: test`, read the email, then `mode: send`. `send` refuses a post whose Broadcast name (`weekly-zh-287`) already exists.
 
 ## Publishing Workflow
