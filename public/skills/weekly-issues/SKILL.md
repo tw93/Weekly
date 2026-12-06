@@ -29,27 +29,27 @@ Returns every issue, newest first. This sample is generated from the current arc
 
 ```json
 {
-  "count": 292,
-  "englishCount": 292,
-  "latestIssue": 292,
+  "count": 293,
+  "englishCount": 293,
+  "latestIssue": 293,
   "issues": [
     {
-      "issue": 292,
-      "title": "第 292 期 - 亚运公园",
-      "name": "亚运公园",
+      "issue": 293,
+      "title": "第 293 期 - 西溪水杉",
+      "name": "西溪水杉",
       "language": "zh-Hans",
-      "date": "2026/11/30",
-      "description": "封面图拍摄于周日去拱墅区亚运公园遛娃，人有点多，非常热闹，还挺适合的，不过不适合不带娃的那种，因为小孩太多了，抓住最后杭州的秋天，很好看。",
-      "coverImage": "https://cdn.fliggy.com/pic/29209.jpg",
-      "url": "https://weekly.tw93.fun/posts/292",
-      "markdownUrl": "https://weekly.tw93.fun/posts/292.md",
-      "jsonUrl": "https://weekly.tw93.fun/api/posts/292.json",
+      "date": "2026/12/07",
+      "description": "封面图拍摄于周末两天都出门赏秋，第一天去了西溪湿地看水杉，很好看，由于大，显得人不多，第二天去了下杨家牌楼后面徒徒步，人稍微多一点，整体还是很舒服了，杭州最后的秋天，今天温度居然30度，你敢信！",
+      "coverImage": "https://cdn.fliggy.com/pic/29307.jpg",
+      "url": "https://weekly.tw93.fun/posts/293",
+      "markdownUrl": "https://weekly.tw93.fun/posts/293.md",
+      "jsonUrl": "https://weekly.tw93.fun/api/posts/293.json",
       "translation": {
         "language": "en",
-        "title": "292. Asian Games Park",
-        "url": "https://weekly.tw93.fun/en/posts/292",
-        "markdownUrl": "https://weekly.tw93.fun/en/posts/292.md",
-        "jsonUrl": "https://weekly.tw93.fun/api/en/posts/292.json"
+        "title": "293. Xixi Dawn Redwoods",
+        "url": "https://weekly.tw93.fun/en/posts/293",
+        "markdownUrl": "https://weekly.tw93.fun/en/posts/293.md",
+        "jsonUrl": "https://weekly.tw93.fun/api/en/posts/293.json"
       }
     }
   ]
@@ -63,15 +63,15 @@ For a compact human-readable index of the whole archive, fetch `https://weekly.t
 Append `.md` to any issue URL to get the Markdown source:
 
 ```
-GET https://weekly.tw93.fun/posts/292.md      # Chinese
-GET https://weekly.tw93.fun/en/posts/292.md   # English
+GET https://weekly.tw93.fun/posts/293.md      # Chinese
+GET https://weekly.tw93.fun/en/posts/293.md   # English
 ```
 
 Or take metadata and body together as JSON:
 
 ```
-GET https://weekly.tw93.fun/api/posts/292.json
-GET https://weekly.tw93.fun/api/en/posts/292.json
+GET https://weekly.tw93.fun/api/posts/293.json
+GET https://weekly.tw93.fun/api/en/posts/293.json
 ```
 
 The JSON response carries `contentMarkdown` (the full Markdown body), `translation`, `newerIssue` and `olderIssue`.

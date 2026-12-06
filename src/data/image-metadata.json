@@ -84,6 +84,26 @@
     "height": 3024,
     "mime": "image/jpeg"
   },
+  "https://cdn.fliggy.com/pic/29146.JPG": {
+    "width": 7680,
+    "height": 4320,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.fliggy.com/pic/29209.jpg": {
+    "width": 7680,
+    "height": 4320,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.fliggy.com/pic/29307.jpg": {
+    "width": 5712,
+    "height": 4284,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.fliggy.com/pic/38Horu01.png": {
+    "width": 3356,
+    "height": 2902,
+    "mime": "image/png"
+  },
   "https://cdn.fliggy.com/pic/39jcpx32.png": {
     "width": 2048,
     "height": 1331,
@@ -154,6 +174,16 @@
     "height": 2144,
     "mime": "image/png"
   },
+  "https://cdn.fliggy.com/pic/Dnw1a814.png": {
+    "width": 1600,
+    "height": 1002,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/pic/ESS6rE23.png": {
+    "width": 2048,
+    "height": 1152,
+    "mime": "image/png"
+  },
   "https://cdn.fliggy.com/pic/Fg9c9M32.png": {
     "width": 1920,
     "height": 1080,
@@ -204,9 +234,19 @@
     "height": 2078,
     "mime": "image/png"
   },
+  "https://cdn.fliggy.com/pic/OvINsg42.png": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/png"
+  },
   "https://cdn.fliggy.com/pic/PFHQUk01.png": {
     "width": 2560,
     "height": 1440,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/pic/QY7Fs106.png": {
+    "width": 3554,
+    "height": 2884,
     "mime": "image/png"
   },
   "https://cdn.fliggy.com/pic/RBPkvo03.png": {
@@ -224,6 +264,11 @@
     "height": 1968,
     "mime": "image/png"
   },
+  "https://cdn.fliggy.com/pic/WtwHal31.png": {
+    "width": 2000,
+    "height": 1091,
+    "mime": "image/png"
+  },
   "https://cdn.fliggy.com/pic/Ync31T08.png": {
     "width": 1258,
     "height": 2048,
@@ -234,9 +279,19 @@
     "height": 760,
     "mime": "image/png"
   },
+  "https://cdn.fliggy.com/pic/d9glaV14.png": {
+    "width": 2048,
+    "height": 1152,
+    "mime": "image/png"
+  },
   "https://cdn.fliggy.com/pic/f7tdIy40.png": {
     "width": 943,
     "height": 2048,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/pic/f9afRp33.png": {
+    "width": 2048,
+    "height": 1152,
     "mime": "image/png"
   },
   "https://cdn.fliggy.com/pic/gVNVxB05.png": {
@@ -317,6 +372,11 @@
   "https://cdn.fliggy.com/pic/xShacl59.png": {
     "width": 1920,
     "height": 1200,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/pic/xgHMUn58.png": {
+    "width": 1920,
+    "height": 960,
     "mime": "image/png"
   },
   "https://cdn.fliggy.com/pic/xzkNlp10.png": {
@@ -1244,6 +1304,11 @@
     "height": 600,
     "mime": "image/png"
   },
+  "https://cdn.tw93.fun/blog/pic/goods-2026-cover.webp": {
+    "width": 2500,
+    "height": 1000,
+    "mime": "image/webp"
+  },
   "https://cdn.tw93.fun/blog/pic/gv97iD44.png": {
     "width": 1536,
     "height": 2048,
@@ -1263,6 +1328,11 @@
     "width": 2048,
     "height": 1536,
     "mime": "image/png"
+  },
+  "https://cdn.tw93.fun/blog/pic/mac-apps-2026.webp": {
+    "width": 2400,
+    "height": 1350,
+    "mime": "image/webp"
   },
   "https://cdn.tw93.fun/blog/pic/mole-mac-cover.png": {
     "width": 1500,
@@ -3939,6 +4009,11 @@
     "height": 992,
     "mime": "image/png"
   },
+  "https://cdn.tw93.fun/notes/1200/3_2129182571531792384.webp": {
+    "width": 1200,
+    "height": 608,
+    "mime": "image/webp"
+  },
   "https://cdn.tw93.fun/notes/3_2115689850385141760.jpg": {
     "width": 2048,
     "height": 2048,
@@ -4029,6 +4104,111 @@
     "height": 948,
     "mime": "image/jpeg"
   },
+  "https://cdn.tw93.fun/notes/3_2123324977512693760.jpg": {
+    "width": 2047,
+    "height": 1131,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2124024169910394880.jpg": {
+    "width": 2048,
+    "height": 1536,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2124084594530308096.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2124084594555404288.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2124084594559590400.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2124084594563846145.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2126258715619979264.jpg": {
+    "width": 2048,
+    "height": 1536,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2126258715619991552.jpg": {
+    "width": 2048,
+    "height": 1536,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2126258715619995648.jpg": {
+    "width": 2048,
+    "height": 1536,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2126258715632566272.jpg": {
+    "width": 2048,
+    "height": 1536,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2126663136120020993.jpg": {
+    "width": 1770,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2126996055317499905.jpg": {
+    "width": 2048,
+    "height": 1152,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2127292347004399616.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2128020602380582912.jpg": {
+    "width": 2048,
+    "height": 1102,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2128322219629780992.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2128322219633963008.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2128322219638161408.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2128322220762234880.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2128648958063083520.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2128648958084083712.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2128648958088249345.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
   "https://cdn.tw93.fun/uPic/1gevLE01.png": {
     "width": 3972,
     "height": 2296,
@@ -4107,6 +4287,11 @@
   "https://cdn.tw93.fun/uPic/4YjJGQ44.png": {
     "width": 1080,
     "height": 789,
+    "mime": "image/png"
+  },
+  "https://cdn.tw93.fun/uPic/4pFCge43.png": {
+    "width": 3538,
+    "height": 2514,
     "mime": "image/png"
   },
   "https://cdn.tw93.fun/uPic/5Ez4qx34.png": {
@@ -4219,6 +4404,11 @@
     "height": 2274,
     "mime": "image/png"
   },
+  "https://cdn.tw93.fun/uPic/MVsdxC45.png": {
+    "width": 2360,
+    "height": 1475,
+    "mime": "image/png"
+  },
   "https://cdn.tw93.fun/uPic/MZswYA27.png": {
     "width": 3996,
     "height": 2196,
@@ -4324,6 +4514,16 @@
     "height": 2048,
     "mime": "image/png"
   },
+  "https://cdn.tw93.fun/uPic/emfUUk02.png": {
+    "width": 2748,
+    "height": 1894,
+    "mime": "image/png"
+  },
+  "https://cdn.tw93.fun/uPic/file-6610eb22414f8553dea91b41264ec16c02.png": {
+    "width": 4311,
+    "height": 2574,
+    "mime": "image/png"
+  },
   "https://cdn.tw93.fun/uPic/h6KPtR10.png": {
     "width": 3158,
     "height": 2316,
@@ -4387,6 +4587,11 @@
   "https://cdn.tw93.fun/uPic/nEIX5042.png": {
     "width": 1500,
     "height": 600,
+    "mime": "image/png"
+  },
+  "https://cdn.tw93.fun/uPic/nGPNPK47.png": {
+    "width": 2794,
+    "height": 1964,
     "mime": "image/png"
   },
   "https://cdn.tw93.fun/uPic/pgmjjD23.png": {
