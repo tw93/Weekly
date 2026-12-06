@@ -131,3 +131,5 @@ Last is GPT, which I barely want to talk about. Honestly it really needs to step
 Honestly, I think all three of these models have already surpassed 99% of humans in raw intelligence and capability. The intellect we humans used to pride ourselves on in nature is gradually becoming worth less, and the degrees and big-tech engineering resumes we spent half our lives building are aging out even faster. Bit by bit, I've stopped treating my pre-AI engineering skills and nice-looking past experience as capital; they're slowly turning into dead weight instead. It brings to mind a paradox too: the previous generation of internet companies that excelled before AI and built great products might find that the very achievements they're proudest of are actually liabilities now.
 
 So let's look forward and not look back. Cheers! Today's drink is the salted plum sparkling Americano from Hangzhou's Alfredberg Gallery Coffee, super refreshing with great layers, really good!
+
+<img src="https://cdn.tw93.fun/notes/3_2127962357255249920.jpg" width="400" />
