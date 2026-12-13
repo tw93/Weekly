@@ -33,6 +33,7 @@ const PICKS = {
   "https://cdn.fliggy.com/pic/mole-xhs43.mp4": 8.4,
   "https://gw.alipayobjects.com/os/k/if/slash.mp4": 4,
   "https://cdn.tw93.fun/notes/13_2121632076097277952.mp4": 55,
+  "https://cdn.tw93.fun/notes/13_2130960239365357570.mp4": 3.2,
 };
 
 const videoSrc = (tag) => tag.match(/\bsrc="([^"]+)"/)?.[1];

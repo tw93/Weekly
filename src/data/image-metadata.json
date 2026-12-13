@@ -1,4 +1,24 @@
 {
+  "https://cdn.fliggy.com/1a7ff03f.png": {
+    "width": 2654,
+    "height": 1946,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/c246d818.png": {
+    "width": 1884,
+    "height": 715,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/cb98c3f6.jpg": {
+    "width": 5712,
+    "height": 4284,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.fliggy.com/cc9d4e5c.png": {
+    "width": 1720,
+    "height": 560,
+    "mime": "image/png"
+  },
   "https://cdn.fliggy.com/pic/01-cover38.png": {
     "width": 1242,
     "height": 1660,
@@ -4210,6 +4230,26 @@
     "mime": "image/jpeg"
   },
   "https://cdn.tw93.fun/notes/3_2128648958088249345.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2129786688067276801.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2129879324941795328.jpg": {
+    "width": 2048,
+    "height": 936,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2130222489615974400.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2130596041280090112.jpg": {
     "width": 1536,
     "height": 2048,
     "mime": "image/jpeg"
