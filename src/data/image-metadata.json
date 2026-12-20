@@ -1,7 +1,27 @@
 {
+  "https://cdn.fliggy.com/0a795ae6.png": {
+    "width": 5120,
+    "height": 2880,
+    "mime": "image/png"
+  },
   "https://cdn.fliggy.com/1a7ff03f.png": {
     "width": 2654,
     "height": 1946,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/3c921800.png": {
+    "width": 2000,
+    "height": 1250,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/41c78f02.png": {
+    "width": 2503,
+    "height": 2045,
+    "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/7c40e649.png": {
+    "width": 3592,
+    "height": 2846,
     "mime": "image/png"
   },
   "https://cdn.fliggy.com/c246d818.png": {
@@ -18,6 +38,11 @@
     "width": 1720,
     "height": 560,
     "mime": "image/png"
+  },
+  "https://cdn.fliggy.com/eb79ab8e.jpg": {
+    "width": 7728,
+    "height": 5152,
+    "mime": "image/jpeg"
   },
   "https://cdn.fliggy.com/pic/01-cover38.png": {
     "width": 1242,
@@ -1333,6 +1358,11 @@
     "width": 1536,
     "height": 2048,
     "mime": "image/png"
+  },
+  "https://cdn.tw93.fun/blog/pic/hangzhou-food-16.webp": {
+    "width": 2400,
+    "height": 2460,
+    "mime": "image/webp"
   },
   "https://cdn.tw93.fun/blog/pic/j7ICAj15.png": {
     "width": 1536,
@@ -4250,6 +4280,21 @@
     "mime": "image/jpeg"
   },
   "https://cdn.tw93.fun/notes/3_2130596041280090112.jpg": {
+    "width": 1536,
+    "height": 2048,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2132818954813067264.jpg": {
+    "width": 2047,
+    "height": 1419,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2133506423493648384.jpg": {
+    "width": 1640,
+    "height": 1500,
+    "mime": "image/jpeg"
+  },
+  "https://cdn.tw93.fun/notes/3_2134274973481250816.jpg": {
     "width": 1536,
     "height": 2048,
     "mime": "image/jpeg"
