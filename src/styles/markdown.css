@@ -139,6 +139,15 @@ a:hover {
   text-autospace: normal;
 }
 
+.markdown-body.heti > :is(h2, h3) {
+  text-wrap-style: balance;
+}
+
+html:lang(en) .markdown-body.heti > p:not(:has(br, img, video)),
+html:lang(en) .markdown-body.heti li > p:not(:has(br, img, video)) {
+  text-wrap-style: pretty;
+}
+
 .heti::before,
 .heti::after {
   content: "";
