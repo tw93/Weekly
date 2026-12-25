@@ -286,6 +286,7 @@ const giscusAttrs = {
     }
 
     .post-footer a {
+      white-space: nowrap;
       color: var(--theme-accent);
     }
 
@@ -399,8 +400,9 @@ const giscusAttrs = {
           >
         </div>
         <Subscribe lang={lang === 'en' ? 'en' : 'zh'} />
-        <hr class='post-divider' />
-        <div class='flex justify-between md:flex-row flex-col mt-2 post-footer'>
+        <!-- The newsletter parser stops at this marker. -->
+        <hr class='post-divider' hidden />
+        <div class='flex justify-between md:flex-row flex-col mt-8 post-footer'>
           <div class='text-gray-800 dark:text-gray-200 flex-1'>
             {lang === 'en' ? 'Published at: ' : '发布日期：'}<a
               href={`https://github.com/${SITE.repo}/tree/main/src/pages${url}.md`}
@@ -409,17 +411,13 @@ const giscusAttrs = {
               title={lang === 'en' ? 'Edit' : '编辑'}>{date}</a
             >
           </div>
-          <div class='md:mt-0 mt-4 flex-1 text-right'>
-            {nextUrl ? <><a href={translatePath(nextUrl)}>{lang === 'en' ? 'Next' : '下一篇'}</a> | </> : null}
-            {prevUrl ? <><a href={translatePath(prevUrl)}>{lang === 'en' ? 'Prev' : '上一篇'}</a> | </> : null}
-            <a href={translatePath('/')}>{lang === 'en' ? 'Home' : '去首页'}</a> |{' '}
+          <div class='mt-4 flex flex-wrap justify-end gap-x-4 gap-y-2 md:mt-0'>
+            {nextUrl && <a href={translatePath(nextUrl)}>{lang === 'en' ? 'Next' : '下一篇'}</a>}
+            {prevUrl && <a href={translatePath(prevUrl)}>{lang === 'en' ? 'Prev' : '上一篇'}</a>}
+            <a href={translatePath('/')}>{lang === 'en' ? 'Home' : '去首页'}</a>
             <a href={`https://x.com/${SITE.twitterId}`} target='_blank' title={lang === 'en' ? 'Follow' : '关注'}>Twitter</a>
-            <span class='lg:inline hidden'>
-              {' '}| <a href={`https://github.com/${SITE.repo}`} title={lang === 'en' ? 'Star' : '点个 Star'} target='_blank'>Github</a>
-            </span>
-            <span class='xl:inline hidden'>
-              {' '}| <a href={lang === 'en' ? '/en/rss.xml' : '/rss.xml'} title={lang === 'en' ? 'Subscribe' : '订阅'} target='_blank'>RSS</a>
-            </span>
+            <a class='hidden lg:inline' href={`https://github.com/${SITE.repo}`} title={lang === 'en' ? 'Star' : '点个 Star'} target='_blank'>GitHub</a>
+            <a class='hidden xl:inline' href={lang === 'en' ? '/en/rss.xml' : '/rss.xml'} title={lang === 'en' ? 'Subscribe' : '订阅'} target='_blank'>RSS</a>
           </div>
         </div>
       </div>
