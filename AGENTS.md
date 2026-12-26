@@ -83,7 +83,7 @@ Text sizes, logo and header alignment, unused-selector deletion, ink-based measu
 
 ## Telegram Channel
 
-- Each issue is also announced in the Telegram channel 「Newlearnerの自留地」 (@NewlearnerChannel) through AyuGram. The agent only fills in the cover and caption in the send dialog, then stops; the maintainer clicks Send or right-clicks it to schedule. The agent never clicks Send, Schedule or any menu item there, because a misclick posts to the whole channel at once.
+- Since issue 287 the maintainer posts to 「Newlearnerの自留地」 (@NewlearnerChannel) alone: output the plain-text caption in chat and do not open AyuGram unless the maintainer explicitly asks to fill the dialog (see `.claude/skills/publish-issue/SKILL.md`; if asked to fill, never click Send, Schedule, or any menu item).
 
 ## Newsletter
 
